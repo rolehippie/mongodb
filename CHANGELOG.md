@@ -1,5 +1,29 @@
 # Changelog
 
+## [3.17.0](https://github.com/rolehippie/mongodb/compare/v3.16.0...v3.17.0) (2026-11-30)
+
+* automated readme update [skip ci] ([2a103af](https://github.com/rolehippie/mongodb/commit/2a103afb647ba8b579a81e35660139b894d25eba))
+* automated release update [skip ci] ([9d77a7e](https://github.com/rolehippie/mongodb/commit/9d77a7e28a050c0e6984777b60529750f5320931))
+* automated release update [skip ci] ([c239d09](https://github.com/rolehippie/mongodb/commit/c239d09c95c3bd077fb636de0d457cc9391ae98d))
+* automated release update [skip ci] ([a74df12](https://github.com/rolehippie/mongodb/commit/a74df12326294a3b68d38a36a5c1a94dc255c6dc))
+* automated release update [skip ci] ([31d2a3d](https://github.com/rolehippie/mongodb/commit/31d2a3d48aee584c00224c49f0fb596d4e5bca51))
+
+### Dependencies
+
+* **minor:** update dependency percona/mongodb_exporter to v0.55.0 ([#113](https://github.com/rolehippie/mongodb/issues/113)) ([e73828e](https://github.com/rolehippie/mongodb/commit/e73828e8a7c31ca5de55c23640f40653d348620f))
+* **mise:** update dependency pipx:ansible-core to v2.22.0 ([#103](https://github.com/rolehippie/mongodb/issues/103)) ([7aa1dff](https://github.com/rolehippie/mongodb/commit/7aa1dff897f15ff3eaff3332ad4ccc6704954d39))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.4 ([#107](https://github.com/rolehippie/mongodb/issues/107)) ([043a4a3](https://github.com/rolehippie/mongodb/commit/043a4a38da0e5363d4e82ecd3552e271da5a3f23))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#109](https://github.com/rolehippie/mongodb/issues/109)) ([8b6788f](https://github.com/rolehippie/mongodb/commit/8b6788f7743cb890d1a0f35b41477400caebb082))
+* **mise:** update dependency pipx:ansible-lint to v26.11.0 ([#105](https://github.com/rolehippie/mongodb/issues/105)) ([2bade6c](https://github.com/rolehippie/mongodb/commit/2bade6c3cd91cecf949cb09c0f86d6763afdecde))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#110](https://github.com/rolehippie/mongodb/issues/110)) ([e8d860c](https://github.com/rolehippie/mongodb/commit/e8d860cd31ea897cc44113d3118aafb77e261e55))
+* **mise:** update dependency pipx:molecule to v26.11.0 ([#106](https://github.com/rolehippie/mongodb/issues/106)) ([72709d7](https://github.com/rolehippie/mongodb/commit/72709d7db02e5f25e62bb50990446500ff9e0c08))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#111](https://github.com/rolehippie/mongodb/issues/111)) ([4aca0e1](https://github.com/rolehippie/mongodb/commit/4aca0e1d0df539eb6be489383c809b082fc00693))
+* **mise:** update dependency prek to v0.5.10 ([#104](https://github.com/rolehippie/mongodb/issues/104)) ([3aa601c](https://github.com/rolehippie/mongodb/commit/3aa601ca671e7e1b84eb2bb216e8df3f5f4b45d8))
+* **mise:** update dependency prek to v0.5.11 ([#108](https://github.com/rolehippie/mongodb/issues/108)) ([b7372c9](https://github.com/rolehippie/mongodb/commit/b7372c95a2ff6bda214bf7deca0be4c842e1fc70))
+* **mise:** update dependency prek to v0.5.12 ([#112](https://github.com/rolehippie/mongodb/issues/112)) ([b2bb282](https://github.com/rolehippie/mongodb/commit/b2bb282d2b8e93c83719703912de23480a4da48a))
+* **mise:** update dependency prek to v0.5.9 ([#102](https://github.com/rolehippie/mongodb/issues/102)) ([3534f04](https://github.com/rolehippie/mongodb/commit/3534f04c709138cd9374fa37d49754ffe7c88147))
+* **mise:** update node.js to v26 ([#101](https://github.com/rolehippie/mongodb/issues/101)) ([3657d29](https://github.com/rolehippie/mongodb/commit/3657d2929ebb623f7a047c703e5d0ac85c06afac))
+
 ## [3.16.0](https://github.com/rolehippie/mongodb/compare/v3.15.0...v3.16.0) (2026-10-26)
 
 ### Dependencies
