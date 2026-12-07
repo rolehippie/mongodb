@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.18.0](https://github.com/rolehippie/mongodb/compare/v3.17.0...v3.18.0) (2026-12-07)
+
+### Features
+
+* extend arch detection list to all available values ([5c64037](https://github.com/rolehippie/mongodb/commit/5c64037f4a9a8a95cdd00328ebc5348219848c35))
+
+### Dependencies
+
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#114](https://github.com/rolehippie/mongodb/issues/114)) ([aea2c0b](https://github.com/rolehippie/mongodb/commit/aea2c0bf782bf4bee11dbf1abd6af61fc599c6e6))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#116](https://github.com/rolehippie/mongodb/issues/116)) ([3d86c84](https://github.com/rolehippie/mongodb/commit/3d86c84d0e7155d6e785524e2d0aeff9e35a978b))
+* **mise:** update dependency prek to v0.6.0 ([#115](https://github.com/rolehippie/mongodb/issues/115)) ([489c1be](https://github.com/rolehippie/mongodb/commit/489c1be4ca8b3849d868c9e7d3a0f02e624b354c))
+* **mise:** update dependency prek to v0.6.1 ([#117](https://github.com/rolehippie/mongodb/issues/117)) ([7eae81f](https://github.com/rolehippie/mongodb/commit/7eae81fa0994043487e1abe1b59c67ba87215c85))
+
 ## [3.17.0](https://github.com/rolehippie/mongodb/compare/v3.16.0...v3.17.0) (2026-11-30)
 
 * automated readme update [skip ci] ([2a103af](https://github.com/rolehippie/mongodb/commit/2a103afb647ba8b579a81e35660139b894d25eba))
