@@ -1,5 +1,16 @@
 # Changelog
 
+## [3.19.0](https://github.com/rolehippie/mongodb/compare/v3.18.0...v3.19.0) (2026-12-28)
+
+* automated readme update [skip ci] ([a4c14d5](https://github.com/rolehippie/mongodb/commit/a4c14d55ab7f594895c6bd6003e314e7bb485af0))
+* automated release update [skip ci] ([849d6af](https://github.com/rolehippie/mongodb/commit/849d6afe25ea2fd87c16488dc94c023185a5298e))
+* automated release update [skip ci] ([70ae5d0](https://github.com/rolehippie/mongodb/commit/70ae5d0f8e38c91c0ff3c5f43f196862775c98c1))
+
+### Dependencies
+
+* **minor:** update dependency percona/mongodb_exporter to v0.56.0 ([#118](https://github.com/rolehippie/mongodb/issues/118)) ([d15789c](https://github.com/rolehippie/mongodb/commit/d15789c254381007a50e2e38e6cdb2e1b160a67f))
+* **mise:** update dependency prek to v0.6.2 ([#119](https://github.com/rolehippie/mongodb/issues/119)) ([d93bcdd](https://github.com/rolehippie/mongodb/commit/d93bcddedff6b116dec577da6e2c19369a84f06c))
+
 ## [3.18.0](https://github.com/rolehippie/mongodb/compare/v3.17.0...v3.18.0) (2026-12-07)
 
 ### Features
